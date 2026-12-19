@@ -11,19 +11,19 @@
       "id": 2,
       "name": "Edson Andrade",
       "password": "andrade002",
-      "active": true
+      "active": false
     },
     {
       "id": 3,
       "name": "Francisco Manoel",
       "password": "manoel003",
-      "active": true
+      "active": false
     },
     {
       "id": 4,
       "name": "Jefferson",
       "password": "catarino004",
-      "active": true
+      "active": false
     },
     {
       "id": 5,
@@ -35,7 +35,7 @@
       "id": 6,
       "name": "Gabriel",
       "password": "sartorio006",
-      "active": true
+      "active": false
     },
     {
       "id": 7,
