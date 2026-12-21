@@ -5,7 +5,7 @@
       "id": 1,
       "name": "Valentin Suarez",
       "password": "suarez001",
-      "active": false
+      "active": true
     },
     {
       "id": 2,
